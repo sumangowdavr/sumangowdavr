@@ -62,7 +62,7 @@ Multi-robot coordination · aerial perception and visual servoing · motion plan
 
 - **[risk-aware-smooth-frenet-planner](https://github.com/sumangowdavr/risk-aware-smooth-frenet-planner)** - jerk-minimizing Frenet-frame trajectory planner with risk-aware dynamic obstacle avoidance.
 - **[pedestrian-intent-prediction-carla](https://github.com/sumangowdavr/pedestrian-intent-prediction-carla)** - pedestrian crossing-intent prediction in the CARLA simulator.
-- **[Autonomous-Smooth-driving](https://github.com/sumangowdavr/Autonomous-Smooth-driving)** - smooth trajectory tracking for autonomous driving.
+- **[IBVS Based UAV Tracking April-Tag](https://github.com/sumangowdavr/UAV-Tracking-using-IBVS-and-AprilTag.github.io)** - An Autonomous Ariel Vehicle Tracking April Tag(MAVROS & ROS2).
 
 ---
 
