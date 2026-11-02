@@ -1,79 +1,35 @@
-# Hi, I'm Suman Raj Gowda
+# Suman Gowda
 
-### Building multi-robot systems and vision-guided aerial autonomy.
+I build ROS 2 systems for multi-robot coordination, motion planning and camera-based control. I have an M.S. in Engineering Science from the University at Buffalo, with a robotics focus, and a background in mechanical design.
 
----
+[Portfolio](https://www.acsu.buffalo.edu/~sumangow/) · [LinkedIn](https://www.linkedin.com/in/sumangowda-v-r-58b234221/) · [Email](mailto:sumangowdavr@gmail.com)
 
-### About me
+## Projects
 
-- **M.S. in Robotics & Autonomous Systems** at the **University at Buffalo**, graduating August 2026
-- **Thesis (ADAMS Lab):** decentralized multi-robot cooperative transport (R2P2) and vision-based drone-to-drone tracking
-- **Graduate Robotics Assistant (DREAM Lab):** running hands-on ROS 2 workshops for undergraduates
-- Mechanical engineering background (ANSYS structural analysis), now focused on autonomy, controls, and perception
-- Open to new-grad robotics roles (2026) and Winter 2027 internships
+| Project | What it contains | Current evidence |
+|---|---|---|
+| [ROS 2 supported mobile robot](https://github.com/sumangowdavr/ros2-supported-mobile-robot) | Gazebo Fortress model, sensor bridges, guarded velocity commands and point following | 14 controller tests; model checks; recorded Gazebo smoke tests |
+| [GPS-denied UAV navigation](https://github.com/sumangowdavr/gps-denied-uav-vio-navigation) | Localization-health monitoring, waypoint control and HOLD/recovery mission logic | 10 unit tests and documented synthetic closed-loop validation |
+| [AprilTag UAV mission](https://github.com/sumangowdavr/UAV-Tracking-using-IBVS-and-AprilTag.github.io) | Lawnmower search, tag-pose bridge, velocity alignment and search/track/hover phases | Offline utility checks and synthetic mission validation; PX4 integration remains to be exercised |
+| [Risk-aware Frenet planner](https://github.com/sumangowdavr/risk-aware-smooth-frenet-planner) | Polynomial trajectory sampling, dynamic-obstacle prediction and a proximity-risk cost | Recorded driving scenarios and result figures |
+| [Pedestrian detection and motion estimation](https://github.com/sumangowdavr/pedestrian-intent-prediction-carla) | YOLOv8/CARLA-mask merging, IoU tracking and optical-flow motion labels | A documented 23-frame CARLA run; 30 detector boxes became 52 merged detections |
 
----
+## Research and experience
 
-### Research interests
+**ADAMS Lab, University at Buffalo — Graduate Research Assistant, January 2025–August 2026.** Developed geometry-based cooperative-transport control and orientation-aware object planning. Deployed ROS 2 controllers on four TurtleBot3 robots with 50 Hz Vicon feedback, including rectangular-payload transport on flat ground and ramps and circular-payload ramp demonstrations.
 
-Multi-robot coordination · aerial perception and visual servoing · motion planning · SLAM and state estimation · sim-to-real transfer
+**DREAM Lab — Robotics Deployment and Student Teaching Assistant, May 2025–May 2026.** Programmed camera-guided xArm 6 cube sorting, led weekly workshops on robot arms, sensors and embedded programming, and helped maintain teaching hardware.
 
----
+**MAE 451 — Teaching Assistant, August 2025–May 2026.** Supported undergraduate design teams through CAD, simulation, FEA, design reviews, deliverable feedback and project evaluation.
 
-### Tech stack
+**MARCA Solutions, Pune — July 2022–August 2024.** Worked as a Graduate Engineer Trainee and Junior Mechanical Engineer on CAD/design documentation, structural analysis and sensor/PLC troubleshooting.
 
-**Languages**
+My ongoing UAV research studies image-based visual servoing and forecast-triggered detector scheduling in Gazebo. Physical UAV pursuit remains unverified.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+**Master's thesis:** [Collective Prehensile Transport by Multi-Robot Systems: Generalization and Sim-to-Real Transfer](https://www.proquest.com/docview/3385822866).
 
-**Robotics & simulation**
+## Tools I use
 
-![ROS](https://img.shields.io/badge/ROS%201%20%2F%202-22314E?style=flat-square&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-FF6C00?style=flat-square)
-![MoveIt](https://img.shields.io/badge/MoveIt-0A7BBB?style=flat-square)
-![Nav2](https://img.shields.io/badge/Nav2-2E7D32?style=flat-square)
-![AirSim](https://img.shields.io/badge/AirSim-1E88E5?style=flat-square)
-![Isaac Sim](https://img.shields.io/badge/Isaac%20Sim-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![CARLA](https://img.shields.io/badge/CARLA-323232?style=flat-square)
+Python, C++, MATLAB, ROS 2, TF2, OpenCV, YOLO, KCF/MOSSE, Gazebo, PyBullet, CARLA, Vicon, Linux, Git, CATIA, SolidWorks and ANSYS.
 
-**Perception & ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black)
-
-**Embedded, CAD & tooling**
-
-![PX4](https://img.shields.io/badge/PX4-03C1F0?style=flat-square)
-![Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E1002A?style=flat-square)
-![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-
----
-
-### Featured work
-
-- **[risk-aware-smooth-frenet-planner](https://github.com/sumangowdavr/risk-aware-smooth-frenet-planner)** - jerk-minimizing Frenet-frame trajectory planner with risk-aware dynamic obstacle avoidance.
-- **[pedestrian-intent-prediction-carla](https://github.com/sumangowdavr/pedestrian-intent-prediction-carla)** - pedestrian crossing-intent prediction in the CARLA simulator.
-- **[IBVS Based UAV Tracking April-Tag](https://github.com/sumangowdavr/UAV-Tracking-using-IBVS-and-AprilTag.github.io)** - An Autonomous Ariel Vehicle Tracking April Tag(MAVROS & ROS2).
-
----
-
-### Outside robotics
-
-Cricket, photography, and hardware tinkering on a Prusa MK4.
-
----
-
-### Connect
-
-- Portfolio: https://homepages.buffalo.edu/~sumangowda
-- LinkedIn: https://www.linkedin.com/in/YOUR-HANDLE
-- Email: your.email@buffalo.edu
+I'm based in Buffalo, NY, and interested in robotics, controls, simulation and robot integration roles.
